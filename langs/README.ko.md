@@ -27,6 +27,10 @@ API만으로 데이터를 수집하고 검색한다면 Elasticsearch를 그대�
 <!-- ZedSearch의 간단한 데모는 아래 동영상을 확인하세요. -->
 <!-- [![Zed Youtube](../screenshots/zed-youtube.jpg)](https://www.youtube.com/watch?v=aZXtuVjt1ow) -->
 
+# 문서
+
+문서는 [docs/web](../docs/web/index.md)에서, API 문서는 [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) 또는 [docs](../docs/docs.go), [sdk](https://github.com/vcaesar/zed-go)에서 확인할 수 있습니다
+
 ## Homebrew
 
 macOS와 Linux에서는 [vcaesar/homebrew-tap](https://github.com/vcaesar/homebrew-tap)로 설치할 수 있습니다:
@@ -225,10 +229,6 @@ Docker 이미지(비압축), 동일한 문서 50,000개의 텍스트 인덱스(`
 | 업로드 + 인덱싱                    |  **4,157 vec/s** |       1,451 vec/s |
 | `_flush` 후 벡터 인덱스, 전체 노드 |      **56.5 MB** |           70.4 MB |
 | 유휴 / 최대 메모리, 전체 노드      | **78 / 902 MiB** | 4,517 / 5,360 MiB |
-
-# 문서
-
-문서는 [docs/web](../docs/web/index.md)에서, API 문서는 [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs)에서 확인할 수 있습니다
 
 # 스크린샷
 

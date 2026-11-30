@@ -27,6 +27,10 @@ C'est un remplacement direct d'Elasticsearch si vous ingérez et recherchez des 
 <!-- Regardez la vidéo ci-dessous pour une démonstration rapide de ZedSearch. -->
 <!-- [![Zed Youtube](../screenshots/zed-youtube.jpg)](https://www.youtube.com/watch?v=aZXtuVjt1ow) -->
 
+# Documentation
+
+La documentation est disponible sur [docs/web](../docs/web/index.md), la documentation de l'API sur [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) ou [docs](../docs/docs.go), [sdk](https://github.com/vcaesar/zed-go)
+
 ## Homebrew
 
 macOS et Linux, via [vcaesar/homebrew-tap](https://github.com/vcaesar/homebrew-tap) :
@@ -225,10 +229,6 @@ Médianes de trois exécutions : trois nœuds avec 1 réplique sur une seule VM 
 | Envoi + indexation                             |  **4,157 vec/s** |       1,451 vec/s |
 | Index vectoriel après `_flush`, tous les nœuds |      **56.5 MB** |           70.4 MB |
 | Mémoire au repos / max, tous les nœuds         | **78 / 902 MiB** | 4,517 / 5,360 MiB |
-
-# Documentation
-
-La documentation est disponible sur [docs/web](../docs/web/index.md), la documentation de l'API sur [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs)
 
 # Captures d'écran
 

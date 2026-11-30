@@ -27,6 +27,10 @@ ZedSearch 是一个进行全文索引和向量索引的搜索引擎，也是一�
 <!-- 观看下面的视频，快速了解 ZedSearch 的演示。 -->
 <!-- [![Zed Youtube](../screenshots/zed-youtube.jpg)](https://www.youtube.com/watch?v=aZXtuVjt1ow) -->
 
+# 文档
+
+文档地址：[docs/web](../docs/web/index.md)，API 文档：[zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) 或 [docs](../docs/docs.go)，[sdk](https://github.com/vcaesar/zed-go)
+
 ## Homebrew
 
 macOS 和 Linux，通过 [vcaesar/homebrew-tap](https://github.com/vcaesar/homebrew-tap) 安装：
@@ -225,10 +229,6 @@ Docker 镜像（未压缩）、同样 50,000 篇文档的文本索引（`_flush`
 | 上传 + 建索引                 |  **4,157 vec/s** |       1,451 vec/s |
 | `_flush` 后向量索引，所有节点 |      **56.5 MB** |           70.4 MB |
 | 空闲 / 峰值内存，所有节点     | **78 / 902 MiB** | 4,517 / 5,360 MiB |
-
-# 文档
-
-文档地址：[docs/web](../docs/web/index.md)，API 文档：[zedsearch-docs](https://github.com/zedsearch/zedsearch-docs)
 
 # 截图
 

@@ -27,6 +27,10 @@ Es un reemplazo directo de Elasticsearch si solo ingieres y buscas datos mediant
 <!-- Mira el siguiente video para una demostración rápida de ZedSearch. -->
 <!-- [![Zed Youtube](../screenshots/zed-youtube.jpg)](https://www.youtube.com/watch?v=aZXtuVjt1ow) -->
 
+# Documentación
+
+La documentación está disponible en [docs/web](../docs/web/index.md) y la documentación de la API en [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) o [docs](../docs/docs.go), [sdk](https://github.com/vcaesar/zed-go)
+
 ## Homebrew
 
 macOS y Linux, mediante [vcaesar/homebrew-tap](https://github.com/vcaesar/homebrew-tap):
@@ -225,10 +229,6 @@ Medianas de tres ejecuciones: tres nodos con 1 réplica en una sola VM de Docker
 | Carga + indexación                              |  **4,157 vec/s** |       1,451 vec/s |
 | Índice vectorial tras `_flush`, todos los nodos |      **56.5 MB** |           70.4 MB |
 | Memoria en reposo / máxima, todos los nodos     | **78 / 902 MiB** | 4,517 / 5,360 MiB |
-
-# Documentación
-
-La documentación está disponible en [docs/web](../docs/web/index.md) y la documentación de la API en [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs)
 
 # Capturas de pantalla
 

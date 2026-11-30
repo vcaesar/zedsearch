@@ -27,6 +27,10 @@ API だけでデータを取り込んで検索するのであれば、Elasticsea
 <!-- ZedSearch の簡単なデモは以下の動画をご覧ください。 -->
 <!-- [![Zed Youtube](../screenshots/zed-youtube.jpg)](https://www.youtube.com/watch?v=aZXtuVjt1ow) -->
 
+# ドキュメント
+
+ドキュメントは [docs/web](../docs/web/index.md)、API ドキュメントは [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) または [docs](../docs/docs.go)、[sdk](https://github.com/vcaesar/zed-go) で参照できます。
+
 ## Homebrew
 
 macOS と Linux では [vcaesar/homebrew-tap](https://github.com/vcaesar/homebrew-tap) からインストールできます：
@@ -225,10 +229,6 @@ Docker イメージ（非圧縮）、同じ 50,000 件のドキュメントの�
 | アップロード + インデックス                 |  **4,157 vec/s** |       1,451 vec/s |
 | `_flush` 後のベクトルインデックス、全ノード |      **56.5 MB** |           70.4 MB |
 | アイドル / ピークメモリ、全ノード           | **78 / 902 MiB** | 4,517 / 5,360 MiB |
-
-# ドキュメント
-
-ドキュメントは [docs/web](../docs/web/index.md)、API ドキュメントは [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) で参照できます。
 
 # スクリーンショット
 
