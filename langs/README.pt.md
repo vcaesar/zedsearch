@@ -27,6 +27,10 @@ Ele usa o [vcaesar/riot](https://github.com/vcaesar/riot) como biblioteca de ind
 <!-- Assista ao vídeo abaixo para uma demonstração rápida do ZedSearch. -->
 <!-- [![Zed Youtube](../screenshots/zed-youtube.jpg)](https://www.youtube.com/watch?v=aZXtuVjt1ow) -->
 
+# Documentação
+
+A documentação está disponível em [docs/web](../docs/web/index.md) e a documentação da API em [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) ou [docs](../docs/docs.go), [sdk](https://github.com/vcaesar/zed-go)
+
 ## Homebrew
 
 macOS e Linux, via [vcaesar/homebrew-tap](https://github.com/vcaesar/homebrew-tap):
@@ -225,10 +229,6 @@ Medianas de três execuções: três nós com 1 réplica em uma única VM Docker
 | Envio + indexação                           |  **4,157 vec/s** |       1,451 vec/s |
 | Índice vetorial após `_flush`, todos os nós |      **56.5 MB** |           70.4 MB |
 | Memória ociosa / de pico, todos os nós      | **78 / 902 MiB** | 4,517 / 5,360 MiB |
-
-# Documentação
-
-A documentação está disponível em [docs/web](../docs/web/index.md) e a documentação da API em [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs)
 
 # Capturas de tela
 

@@ -27,6 +27,10 @@ ZedSearch — это поисковый движок с полнотекстов
 <!-- Посмотрите видео ниже, чтобы увидеть краткую демонстрацию ZedSearch. -->
 <!-- [![Zed Youtube](../screenshots/zed-youtube.jpg)](https://www.youtube.com/watch?v=aZXtuVjt1ow) -->
 
+# Документация
+
+Документация доступна в [docs/web](../docs/web/index.md), документация API — в [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) или [docs](../docs/docs.go), [sdk](https://github.com/vcaesar/zed-go)
+
 ## Homebrew
 
 macOS и Linux, через [vcaesar/homebrew-tap](https://github.com/vcaesar/homebrew-tap):
@@ -225,10 +229,6 @@ Docker-образ (без сжатия), текстовый индекс тех 
 | Загрузка + индексация                     |  **4,157 vec/s** |       1,451 vec/s |
 | Векторный индекс после `_flush`, все узлы |      **56.5 MB** |           70.4 MB |
 | Память в простое / пик, все узлы          | **78 / 902 MiB** | 4,517 / 5,360 MiB |
-
-# Документация
-
-Документация доступна в [docs/web](../docs/web/index.md), документация API — в [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs)
 
 # Скриншоты
 
