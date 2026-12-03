@@ -29,7 +29,11 @@ C'est un remplacement direct d'Elasticsearch si vous ingérez et recherchez des 
 
 # Documentation
 
-La documentation est disponible sur [docs/web](../docs/web/index.md), la documentation de l'API sur [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) ou [docs](../docs/docs.go), [sdk](https://github.com/vcaesar/zed-go)
+La documentation est disponible sur [docs/web](../docs/web/index.md), la documentation de l'API sur [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) ou [docs](../docs/docs.go)
+
+# SDK
+
+[sdk-go](https://github.com/vcaesar/zed-go), [sdk-node](https://github.com/vcaesar/zed-node), [sdk-python](https://github.com/vcaesar/zed-python), [sdk-java](https://github.com/vcaesar/zed-java) et autres
 
 ## Homebrew
 

@@ -29,7 +29,11 @@ ZedSearch 是一个进行全文索引和向量索引的搜索引擎，也是一�
 
 # 文档
 
-文档地址：[docs/web](../docs/web/index.md)，API 文档：[zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) 或 [docs](../docs/docs.go)，[sdk](https://github.com/vcaesar/zed-go)
+文档地址：[docs/web](../docs/web/index.md)，API 文档：[zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) 或 [docs](../docs/docs.go)
+
+# SDK
+
+[sdk-go](https://github.com/vcaesar/zed-go), [sdk-node](https://github.com/vcaesar/zed-node), [sdk-python](https://github.com/vcaesar/zed-python), [sdk-java](https://github.com/vcaesar/zed-java) 等
 
 ## Homebrew
 
