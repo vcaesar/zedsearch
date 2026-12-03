@@ -29,7 +29,11 @@ It is a drop-in replacement for Elasticsearch if you only ingest and search data
 
 # Documentation
 
-Documentation is available at [docs/web](./docs/web/index.md), API documentation at [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) or [docs](./docs/docs.go), [sdk](https://github.com/vcaesar/zed-go)
+Documentation is available at [docs/web](./docs/web/index.md), API documentation at [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) or [docs](./docs/docs.go)
+
+# SDK
+
+[sdk-go](https://github.com/vcaesar/zed-go), [sdk-node](https://github.com/vcaesar/zed-node), [sdk-python](https://github.com/vcaesar/zed-python), [sdk-java](https://github.com/vcaesar/zed-java) and others
 
 ## Homebrew
 
