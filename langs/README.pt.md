@@ -29,7 +29,11 @@ Ele usa o [vcaesar/riot](https://github.com/vcaesar/riot) como biblioteca de ind
 
 # Documentação
 
-A documentação está disponível em [docs/web](../docs/web/index.md) e a documentação da API em [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) ou [docs](../docs/docs.go), [sdk](https://github.com/vcaesar/zed-go)
+A documentação está disponível em [docs/web](../docs/web/index.md) e a documentação da API em [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) ou [docs](../docs/docs.go)
+
+# SDK
+
+[sdk-go](https://github.com/vcaesar/zed-go), [sdk-node](https://github.com/vcaesar/zed-node), [sdk-python](https://github.com/vcaesar/zed-python), [sdk-java](https://github.com/vcaesar/zed-java) e outros
 
 ## Homebrew
 

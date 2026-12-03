@@ -29,7 +29,11 @@ ZedSearch — это поисковый движок с полнотекстов
 
 # Документация
 
-Документация доступна в [docs/web](../docs/web/index.md), документация API — в [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) или [docs](../docs/docs.go), [sdk](https://github.com/vcaesar/zed-go)
+Документация доступна в [docs/web](../docs/web/index.md), документация API — в [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) или [docs](../docs/docs.go)
+
+# SDK
+
+[sdk-go](https://github.com/vcaesar/zed-go), [sdk-node](https://github.com/vcaesar/zed-node), [sdk-python](https://github.com/vcaesar/zed-python), [sdk-java](https://github.com/vcaesar/zed-java) и другие
 
 ## Homebrew
 

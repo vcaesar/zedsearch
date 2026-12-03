@@ -29,7 +29,11 @@ API だけでデータを取り込んで検索するのであれば、Elasticsea
 
 # ドキュメント
 
-ドキュメントは [docs/web](../docs/web/index.md)、API ドキュメントは [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) または [docs](../docs/docs.go)、[sdk](https://github.com/vcaesar/zed-go) で参照できます。
+ドキュメントは [docs/web](../docs/web/index.md)、API ドキュメントは [zedsearch-docs](https://github.com/zedsearch/zedsearch-docs) または [docs](../docs/docs.go) で参照できます。
+
+# SDK
+
+[sdk-go](https://github.com/vcaesar/zed-go), [sdk-node](https://github.com/vcaesar/zed-node), [sdk-python](https://github.com/vcaesar/zed-python), [sdk-java](https://github.com/vcaesar/zed-java) など
 
 ## Homebrew
 
