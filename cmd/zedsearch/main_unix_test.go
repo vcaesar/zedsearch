@@ -115,7 +115,7 @@ func TestMainServe(t *testing.T) {
 				"ZED_TRACING_ENABLE=true", "ZED_TRACING_ENDPOINT=http://127.0.0.1:1/v1/traces",
 				"ZED_PROFILER=true", "ZED_PROFILER_SERVER=http://127.0.0.1:1",
 			},
-			false, append([]string{"traces export"}, closed...),
+			false, append([]string{"Tracing shutdown"}, closed...),
 		},
 		{"graceful shutdown error", syscall.SIGTERM, []string{setupEnv + "=close"}, true, []string{"Server Shutdown", "close failed"}},
 		{"immediate close error", syscall.SIGQUIT, []string{setupEnv + "=close"}, false, closeErr},
